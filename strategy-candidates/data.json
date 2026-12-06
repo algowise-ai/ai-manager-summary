@@ -1,0 +1,3515 @@
+{
+  "title_yue": "策略池新候選",
+  "subtitle_yue": "12-01 短名單（新角度）· Phase 1 紙上 only",
+  "built_at": "2026-12-06 08:33:01 HKT",
+  "timezone": "Asia/Hong_Kong",
+  "gate_usd_per_day": 50.0,
+  "phase1_only": true,
+  "proven": 0,
+  "any_candidate_near_gate": false,
+  "rules_yue": [
+    "Phase 1 紙上 only。唔標 proven、唔升真倉、唔開新官方紙。",
+    "唔改 T3 new_entries，唔 enqueue Hermes 068。",
+    "Options Theta／Horse Racing Research／Politics 95–97 維持 hold／NO。",
+    "官方紙閘：近 7 日要企穩 US$50／日。而家八個新候選無一條近閘。"
+  ],
+  "sources": {
+    "scoreboard_generated": "2026-12-05 20:15 HKT",
+    "scoreboard_csv_mtime": "2026-12-05 20:38:25 HKT",
+    "trading_view_generated": "2026-12-06 08:12:03 HKT",
+    "scoreboard_freshness_note_yue": "分數板最新係 08:15 呢輪（csv 約 08:36 寫入）。TV 數字用更新嘅 dashboard 快照，來源分開標。"
+  },
+  "registry": {
+    "paper_live": 10,
+    "collecting": 6,
+    "backtest_only": 4,
+    "report_only": 3,
+    "retired": 9,
+    "proven": 0,
+    "pm_paper": 598,
+    "rows": 630,
+    "phases_raw": {
+      "paper-live": 10,
+      "RETIRED 2026-10-08": 5,
+      "collecting": 6,
+      "backtest-only": 4,
+      "report-only": 3,
+      "RETIRED 2026-10-07": 4,
+      "pm-paper": 598
+    }
+  },
+  "candidates": [
+    {
+      "id": "weather_no_6284_w24_hold",
+      "rank": 1,
+      "title_yue": "weather_no_6284_w24_hold",
+      "subtitle_yue": "最強新角度；已在紙上",
+      "stance_yue": "繼續紙上觀察。唔升官方紙、唔標 proven。",
+      "flags": [
+        "strongest_new_angle",
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM weather_no_6284_w24_hold (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-15",
+        "live_n_raw": "360 settled (+0 open)",
+        "settled": 360,
+        "open": 0,
+        "live_pnl": 754.61,
+        "live_pnl_7d": 236.26,
+        "usd_per_day": 14.9,
+        "days_live": 50.7,
+        "equity": 10754.61,
+        "live_last_update": "2026-12-03 23:44",
+        "live_stale": true,
+        "live_stale_raw": "YES",
+        "note": "equity US$10754.61",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": {
+        "id": "weather_no_5870_w48_mr_hold",
+        "note_yue": "同族 5870 仍然深紅，唔好當同一套信號。",
+        "metrics": {
+          "found": true,
+          "strategy": "PM weather_no_5870_w48_mr_hold (paper)",
+          "project": "Polymarket",
+          "phase": "pm-paper",
+          "live_start": "2026-10-17",
+          "live_n_raw": "164 settled (+1 open)",
+          "settled": 164,
+          "open": 1,
+          "live_pnl": -1218.59,
+          "live_pnl_7d": 437.46,
+          "usd_per_day": -24.76,
+          "days_live": 49.2,
+          "equity": 8774.58,
+          "live_last_update": "2026-12-04 23:46",
+          "live_stale": false,
+          "live_stale_raw": "no",
+          "note": "equity US$8774.58",
+          "source": "strategy_scoreboard.csv",
+          "as_of": "2026-12-05 20:15 HKT",
+          "usd_per_day_computed": false,
+          "pnl_7d_computed": false
+        }
+      },
+      "near_gate": false
+    },
+    {
+      "id": "totals_w24_volspike_hold",
+      "rank": 2,
+      "title_yue": "totals_w24_volspike_hold",
+      "subtitle_yue": "已在紙上嘅 totals 波動抽樣",
+      "stance_yue": "繼續紙上。距離 US$50／日閘仍遠。",
+      "flags": [
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM totals_w24_volspike_hold (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-15",
+        "live_n_raw": "492 settled (+10 open)",
+        "settled": 492,
+        "open": 10,
+        "live_pnl": 125.18,
+        "live_pnl_7d": -134.41,
+        "usd_per_day": 2.47,
+        "days_live": 50.6,
+        "equity": 10101.09,
+        "live_last_update": "2026-12-05 10:05",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$10101.09",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "football_totals_2h_9799",
+      "rank": 3,
+      "title_yue": "football_totals_2h_9799",
+      "subtitle_yue": "足球 totals 2h 紙上",
+      "stance_yue": "繼續紙上。7 日明顯好過全程節奏，仍未近閘。",
+      "flags": [
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM football_totals_2h_9799 (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-09",
+        "live_n_raw": "1127 settled (+1 open)",
+        "settled": 1127,
+        "open": 1,
+        "live_pnl": 156.59,
+        "live_pnl_7d": 62.37,
+        "usd_per_day": 2.73,
+        "days_live": 57.3,
+        "equity": 10157.03,
+        "live_last_update": "2026-12-05 00:18",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$10157.03",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "dual_wing_nba_b2",
+      "rank": 4,
+      "title_yue": "dual_wing_nba_b2",
+      "subtitle_yue": "只觀察 b2，唔擴 wings",
+      "stance_yue": "只觀察 nba b2。唔開／唔擴其他 wing。",
+      "flags": [
+        "observe_b2_only",
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM dual_wing_nba_b2 (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-15",
+        "live_n_raw": "290 settled (+0 open)",
+        "settled": 290,
+        "open": 0,
+        "live_pnl": 143.24,
+        "live_pnl_7d": -44.45,
+        "usd_per_day": 2.81,
+        "days_live": 51.0,
+        "equity": 10143.24,
+        "live_last_update": "2026-12-05 02:54",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$10143.24",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "gm6284_w72_lb24_hold",
+      "rank": 5,
+      "title_yue": "gm6284_w72_lb24_hold",
+      "subtitle_yue": "唔當第二本 sp_other",
+      "stance_yue": "繼續紙上。唔好當成第二本 sp_other 書。7 日仍紅。",
+      "flags": [
+        "not_second_sp_other",
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM gm6284_w72_lb24_hold (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-16",
+        "live_n_raw": "540 settled (+12 open)",
+        "settled": 540,
+        "open": 12,
+        "live_pnl": -262.68,
+        "live_pnl_7d": -548.07,
+        "usd_per_day": -5.3,
+        "days_live": 49.6,
+        "equity": 9680.09,
+        "live_last_update": "2026-12-05 10:05",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$9680.09",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "trend_XAU_1h",
+      "rank": 6,
+      "title_yue": "trend_XAU_1h",
+      "subtitle_yue": "沿用現有 Trading View 紙上；唔開新書",
+      "stance_yue": "繼續現有 TV 紙上。唔開新書。整個 TV sleeve 仍然係紅。",
+      "flags": [
+        "continue_existing_tv_paper",
+        "no_new_book"
+      ],
+      "source": "trading_view",
+      "metrics": {
+        "found": true,
+        "strategy": "trend_XAU_1h",
+        "project": "Trading View",
+        "phase": "tv-paper",
+        "live_start": "2026-10-06 11:59 HKT",
+        "live_n_raw": "20 trades",
+        "settled": 20,
+        "open": 1,
+        "live_pnl": 1103.54,
+        "live_pnl_7d": -486.8065548110553,
+        "usd_per_day": 18.151216964919893,
+        "days_live": 60.8,
+        "equity": 11103.54,
+        "live_last_update": "2026-12-06 07:07:07 HKT",
+        "live_stale": false,
+        "live_stale_raw": null,
+        "note": null,
+        "source": "Trading View dashboard_data.json",
+        "as_of": "2026-12-06 08:12:03 HKT",
+        "usd_per_day_computed": true,
+        "pnl_7d_computed": true,
+        "live_realized": 1103.54,
+        "live_unrealized": 0.0,
+        "live_pf": 2.05,
+        "live_sharpe": 2.64,
+        "open_side": "long",
+        "last_signal": "LONG",
+        "bt_oos_pf": 1.368,
+        "bt_oos_sharpe": 1.097,
+        "bt_oos_trades": 236.0
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "sports_lines_nfl_6h_9099",
+      "rank": 7,
+      "title_yue": "sports_lines_nfl_6h_9099",
+      "subtitle_yue": "NFL lines 6h 紙上",
+      "stance_yue": "繼續紙上。全程每日非常低，7 日好啲但仍遠未近閘。",
+      "flags": [
+        "already_on_paper"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM sports_lines_nfl_6h_9099 (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-15",
+        "live_n_raw": "187 settled (+0 open)",
+        "settled": 187,
+        "open": 0,
+        "live_pnl": 76.37,
+        "live_pnl_7d": 27.13,
+        "usd_per_day": 1.49,
+        "days_live": 51.1,
+        "equity": 10076.37,
+        "live_last_update": "2026-12-04 04:21",
+        "live_stale": true,
+        "live_stale_raw": "YES",
+        "note": "equity US$10076.37",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    },
+    {
+      "id": "intl_favourite_dip_hold",
+      "rank": 8,
+      "title_yue": "intl_favourite_dip_hold",
+      "subtitle_yue": "只作研究；樣本極薄而且過期",
+      "stance_yue": "只作研究，唔 promote。n=6，來源自 11-18 起 stale。",
+      "flags": [
+        "research_only",
+        "thin_sample",
+        "stale"
+      ],
+      "source": "scoreboard",
+      "metrics": {
+        "found": true,
+        "strategy": "PM intl_favourite_dip_hold (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-11-10",
+        "live_n_raw": "7 settled (+0 open)",
+        "settled": 7,
+        "open": 0,
+        "live_pnl": 311.14,
+        "live_pnl_7d": 54.45,
+        "usd_per_day": 12.3,
+        "days_live": 25.3,
+        "equity": 10311.14,
+        "live_last_update": "2026-12-03 04:13",
+        "live_stale": true,
+        "live_stale_raw": "YES",
+        "note": "equity US$10311.14",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      "sibling": null,
+      "near_gate": false
+    }
+  ],
+  "sp_other_watch": {
+    "id": "sp_other_w72_highc_dip_hold",
+    "title_yue": "sp_other_w72（池外，已在觀察）",
+    "stance_yue": "仍然最接近官方紙 US$50／日閘，但未企穩過閘。已經喺度觀察。唔升官方紙、唔標 proven、唔當 12-01 新候選。",
+    "off_pool": true,
+    "do_not_promote": true,
+    "metrics": {
+      "found": true,
+      "strategy": "PM sp_other_w72_highc_dip_hold (paper)",
+      "project": "Polymarket",
+      "phase": "pm-paper",
+      "live_start": "2026-10-14",
+      "live_n_raw": "368 settled (+4 open)",
+      "settled": 368,
+      "open": 4,
+      "live_pnl": 2036.0,
+      "live_pnl_7d": -139.41,
+      "usd_per_day": 39.46,
+      "days_live": 51.6,
+      "equity": 12003.21,
+      "live_last_update": "2026-12-05 10:05",
+      "live_stale": false,
+      "live_stale_raw": "no",
+      "note": "equity US$12003.21",
+      "source": "strategy_scoreboard.csv",
+      "as_of": "2026-12-05 20:15 HKT",
+      "usd_per_day_computed": false,
+      "pnl_7d_computed": false
+    },
+    "wallets": [
+      {
+        "found": true,
+        "strategy": "PM wallet_sp_other_w72_highc_dip_hold_1k10 (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-11-04",
+        "live_n_raw": "342 settled (+11 open)",
+        "settled": 342,
+        "open": 11,
+        "live_pnl": -69.73,
+        "live_pnl_7d": -34.9,
+        "usd_per_day": -2.21,
+        "days_live": 31.5,
+        "equity": 921.09,
+        "live_last_update": "2026-12-05 08:13",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$921.09",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      },
+      {
+        "found": true,
+        "strategy": "PM wallet_sp_other_w72_highc_dip_hold (paper)",
+        "project": "Polymarket",
+        "phase": "pm-paper",
+        "live_start": "2026-10-20",
+        "live_n_raw": "582 settled (+11 open)",
+        "settled": 582,
+        "open": 11,
+        "live_pnl": -17.98,
+        "live_pnl_7d": -3.49,
+        "usd_per_day": -0.39,
+        "days_live": 45.6,
+        "equity": 81.1,
+        "live_last_update": "2026-12-05 08:13",
+        "live_stale": false,
+        "live_stale_raw": "no",
+        "note": "equity US$81.10",
+        "source": "strategy_scoreboard.csv",
+        "as_of": "2026-12-05 20:15 HKT",
+        "usd_per_day_computed": false,
+        "pnl_7d_computed": false
+      }
+    ],
+    "closest_to_gate": true,
+    "gate_usd_per_day": 50.0,
+    "over_gate": false
+  },
+  "tv_sleeve": {
+    "found": true,
+    "as_of": "2026-12-06 08:12:03 HKT",
+    "source": "Trading View dashboard_data.json",
+    "n_books": 428,
+    "n_live": 428,
+    "open_positions": 98,
+    "capital_deployed_usd": 4280000.0,
+    "sleeve_equity_usd": 4261483.23,
+    "realized_usd": -18516.81116673748,
+    "unrealized_usd": -4103.4558219694345,
+    "pnl": -22620.266988706913,
+    "pnl_7d": -7176.7869999995455,
+    "pnl_7d_computed": true,
+    "last_run_hkt": "2026-12-06 07:07 HKT",
+    "still_red": true
+  },
+  "history": {
+    "weather_no_6284_w24_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": 418.94,
+        "pnl_7d": 418.94,
+        "usd_per_day": 114.54,
+        "days_live": 3.7
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": 75.54,
+        "pnl_7d": 75.54,
+        "usd_per_day": 16.22,
+        "days_live": 4.7
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 190.31,
+        "pnl_7d": 190.31,
+        "usd_per_day": 33.64,
+        "days_live": 5.7
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 126.29,
+        "pnl_7d": 126.29,
+        "usd_per_day": 18.97,
+        "days_live": 6.7
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 55.17,
+        "pnl_7d": 55.17,
+        "usd_per_day": 7.21,
+        "days_live": 7.7
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 300.63,
+        "pnl_7d": 253.02,
+        "usd_per_day": 34.72,
+        "days_live": 8.7
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 183.62,
+        "pnl_7d": 72.12,
+        "usd_per_day": 19.01,
+        "days_live": 9.7
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 191.39,
+        "pnl_7d": -227.56,
+        "usd_per_day": 17.96,
+        "days_live": 10.7
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 162.85,
+        "pnl_7d": 87.31,
+        "usd_per_day": 13.97,
+        "days_live": 11.7
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": 170.61,
+        "pnl_7d": -19.7,
+        "usd_per_day": 13.48,
+        "days_live": 12.7
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 229.34,
+        "pnl_7d": 103.05,
+        "usd_per_day": 16.79,
+        "days_live": 13.7
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 298.4,
+        "pnl_7d": 243.23,
+        "usd_per_day": 20.36,
+        "days_live": 14.7
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 428.9,
+        "pnl_7d": 128.27,
+        "usd_per_day": 27.39,
+        "days_live": 15.7
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 320.78,
+        "pnl_7d": 137.16,
+        "usd_per_day": 19.26,
+        "days_live": 16.7
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 130.63,
+        "pnl_7d": -60.75,
+        "usd_per_day": 7.4,
+        "days_live": 17.7
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 161.01,
+        "pnl_7d": -1.83,
+        "usd_per_day": 8.63,
+        "days_live": 18.7
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 114.67,
+        "pnl_7d": -55.94,
+        "usd_per_day": 5.83,
+        "days_live": 19.7
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 149.77,
+        "pnl_7d": -79.58,
+        "usd_per_day": 7.25,
+        "days_live": 20.7
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": 114.87,
+        "pnl_7d": -183.53,
+        "usd_per_day": 5.3,
+        "days_live": 21.7
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": 489.73,
+        "pnl_7d": 60.83,
+        "usd_per_day": 21.61,
+        "days_live": 22.7
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": 342.96,
+        "pnl_7d": -11.32,
+        "usd_per_day": 14.81,
+        "days_live": 23.2
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": 342.96,
+        "pnl_7d": 212.33,
+        "usd_per_day": 13.91,
+        "days_live": 24.7
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": -57.28,
+        "pnl_7d": -218.29,
+        "usd_per_day": -2.23,
+        "days_live": 25.7
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 56.56,
+        "pnl_7d": -58.11,
+        "usd_per_day": 2.12,
+        "days_live": 26.7
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": -207.95,
+        "pnl_7d": -357.72,
+        "usd_per_day": -7.52,
+        "days_live": 27.7
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": -515.53,
+        "pnl_7d": -630.4,
+        "usd_per_day": -17.99,
+        "days_live": 28.7
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": -494.45,
+        "pnl_7d": -837.41,
+        "usd_per_day": -16.67,
+        "days_live": 29.7
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": -78.3,
+        "pnl_7d": -302.28,
+        "usd_per_day": -2.55,
+        "days_live": 30.7
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": -7.02,
+        "pnl_7d": 50.26,
+        "usd_per_day": -0.22,
+        "days_live": 31.7
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 132.11,
+        "pnl_7d": 189.39,
+        "usd_per_day": 4.05,
+        "days_live": 32.7
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 306.31,
+        "pnl_7d": 249.75,
+        "usd_per_day": 9.1,
+        "days_live": 33.7
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 340.62,
+        "pnl_7d": 548.57,
+        "usd_per_day": 9.83,
+        "days_live": 34.7
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 340.62,
+        "pnl_7d": 856.14,
+        "usd_per_day": 9.55,
+        "days_live": 35.7
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 239.22,
+        "pnl_7d": 733.66,
+        "usd_per_day": 6.53,
+        "days_live": 36.7
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": 418.89,
+        "pnl_7d": 497.19,
+        "usd_per_day": 11.12,
+        "days_live": 37.7
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 418.89,
+        "pnl_7d": 425.91,
+        "usd_per_day": 10.84,
+        "days_live": 38.7
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 498.93,
+        "pnl_7d": 366.83,
+        "usd_per_day": 12.58,
+        "days_live": 39.7
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 230.63,
+        "pnl_7d": -127.78,
+        "usd_per_day": 5.67,
+        "days_live": 40.7
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 230.63,
+        "pnl_7d": -109.98,
+        "usd_per_day": 5.54,
+        "days_live": 41.7
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 360.04,
+        "pnl_7d": 120.82,
+        "usd_per_day": 8.44,
+        "days_live": 42.7
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 518.35,
+        "pnl_7d": 279.13,
+        "usd_per_day": 11.87,
+        "days_live": 43.7
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 643.33,
+        "pnl_7d": 314.03,
+        "usd_per_day": 14.57,
+        "days_live": 44.2
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 729.61,
+        "pnl_7d": 310.72,
+        "usd_per_day": 15.98,
+        "days_live": 45.7
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 658.88,
+        "pnl_7d": 159.95,
+        "usd_per_day": 14.12,
+        "days_live": 46.7
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 728.24,
+        "pnl_7d": 497.6,
+        "usd_per_day": 15.28,
+        "days_live": 47.7
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 728.24,
+        "pnl_7d": 497.6,
+        "usd_per_day": 14.97,
+        "days_live": 48.7
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 754.61,
+        "pnl_7d": 394.57,
+        "usd_per_day": 15.2,
+        "days_live": 49.7
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 754.61,
+        "pnl_7d": 236.26,
+        "usd_per_day": 14.9,
+        "days_live": 50.7
+      }
+    ],
+    "weather_no_5870_w48_mr_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": 70.31,
+        "pnl_7d": 70.31,
+        "usd_per_day": 31.71,
+        "days_live": 2.2
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": -31.59,
+        "pnl_7d": -31.59,
+        "usd_per_day": -9.82,
+        "days_live": 3.2
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 16.02,
+        "pnl_7d": 16.02,
+        "usd_per_day": 3.8,
+        "days_live": 4.2
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 47.65,
+        "pnl_7d": 47.65,
+        "usd_per_day": 9.13,
+        "days_live": 5.2
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 290.48,
+        "pnl_7d": 290.48,
+        "usd_per_day": 46.72,
+        "days_live": 6.2
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 875.6,
+        "pnl_7d": 875.6,
+        "usd_per_day": 121.32,
+        "days_live": 7.2
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 381.66,
+        "pnl_7d": 311.35,
+        "usd_per_day": 46.45,
+        "days_live": 8.2
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 568.7,
+        "pnl_7d": 498.38,
+        "usd_per_day": 61.7,
+        "days_live": 9.2
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 468.7,
+        "pnl_7d": 500.28,
+        "usd_per_day": 45.87,
+        "days_live": 10.2
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": 468.7,
+        "pnl_7d": 452.68,
+        "usd_per_day": 41.78,
+        "days_live": 11.2
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 605.04,
+        "pnl_7d": 557.4,
+        "usd_per_day": 49.52,
+        "days_live": 12.2
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 605.04,
+        "pnl_7d": 314.56,
+        "usd_per_day": 45.78,
+        "days_live": 13.2
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 605.04,
+        "pnl_7d": -270.56,
+        "usd_per_day": 42.56,
+        "days_live": 14.2
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 736.19,
+        "pnl_7d": 354.52,
+        "usd_per_day": 48.38,
+        "days_live": 15.2
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 436.19,
+        "pnl_7d": -132.51,
+        "usd_per_day": 26.9,
+        "days_live": 16.2
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 232.19,
+        "pnl_7d": -236.51,
+        "usd_per_day": 13.49,
+        "days_live": 17.2
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 232.19,
+        "pnl_7d": -300.44,
+        "usd_per_day": 12.75,
+        "days_live": 18.2
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 160.25,
+        "pnl_7d": -444.8,
+        "usd_per_day": 8.34,
+        "days_live": 19.2
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": -112.62,
+        "pnl_7d": -717.67,
+        "usd_per_day": -5.57,
+        "days_live": 20.2
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": -396.77,
+        "pnl_7d": -1001.81,
+        "usd_per_day": -18.7,
+        "days_live": 21.2
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": -448.95,
+        "pnl_7d": -1112.73,
+        "usd_per_day": -20.67,
+        "days_live": 21.7
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": -448.95,
+        "pnl_7d": -885.14,
+        "usd_per_day": -19.34,
+        "days_live": 23.2
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": -566.39,
+        "pnl_7d": -798.58,
+        "usd_per_day": -23.39,
+        "days_live": 24.2
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": -507.0,
+        "pnl_7d": -739.19,
+        "usd_per_day": -20.11,
+        "days_live": 25.2
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": -640.64,
+        "pnl_7d": -800.88,
+        "usd_per_day": -24.44,
+        "days_live": 26.2
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": -582.82,
+        "pnl_7d": -470.2,
+        "usd_per_day": -21.41,
+        "days_live": 27.2
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": -863.48,
+        "pnl_7d": -466.71,
+        "usd_per_day": -30.6,
+        "days_live": 28.2
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": -1169.66,
+        "pnl_7d": -686.11,
+        "usd_per_day": -40.03,
+        "days_live": 29.2
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": -1169.66,
+        "pnl_7d": -755.33,
+        "usd_per_day": -38.71,
+        "days_live": 30.2
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": -1169.66,
+        "pnl_7d": -603.27,
+        "usd_per_day": -37.47,
+        "days_live": 31.2
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": -1122.01,
+        "pnl_7d": -615.01,
+        "usd_per_day": -34.83,
+        "days_live": 32.2
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": -1151.48,
+        "pnl_7d": -581.16,
+        "usd_per_day": -34.67,
+        "days_live": 33.2
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": -1151.48,
+        "pnl_7d": -568.66,
+        "usd_per_day": -33.65,
+        "days_live": 34.2
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": -1203.61,
+        "pnl_7d": -340.13,
+        "usd_per_day": -34.18,
+        "days_live": 35.2
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": -1203.61,
+        "pnl_7d": -33.95,
+        "usd_per_day": -33.23,
+        "days_live": 36.2
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": -1404.35,
+        "pnl_7d": -234.69,
+        "usd_per_day": -37.73,
+        "days_live": 37.2
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": -1397.48,
+        "pnl_7d": -227.82,
+        "usd_per_day": -36.57,
+        "days_live": 38.2
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": -1397.48,
+        "pnl_7d": -275.47,
+        "usd_per_day": -35.63,
+        "days_live": 39.2
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": -1397.48,
+        "pnl_7d": -246.0,
+        "usd_per_day": -34.75,
+        "days_live": 40.2
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": -1397.48,
+        "pnl_7d": -246.0,
+        "usd_per_day": -33.91,
+        "days_live": 41.2
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": -1656.05,
+        "pnl_7d": -452.44,
+        "usd_per_day": -39.23,
+        "days_live": 42.2
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": -1543.59,
+        "pnl_7d": -339.97,
+        "usd_per_day": -36.13,
+        "days_live": 42.7
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": -1580.95,
+        "pnl_7d": -176.59,
+        "usd_per_day": -35.75,
+        "days_live": 44.2
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": -1681.28,
+        "pnl_7d": -283.8,
+        "usd_per_day": -37.18,
+        "days_live": 45.2
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": -1583.16,
+        "pnl_7d": -185.68,
+        "usd_per_day": -34.25,
+        "days_live": 46.2
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": -1373.25,
+        "pnl_7d": 24.23,
+        "usd_per_day": -29.08,
+        "days_live": 47.2
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": -1373.25,
+        "pnl_7d": 24.23,
+        "usd_per_day": -28.48,
+        "days_live": 48.2
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": -1218.59,
+        "pnl_7d": 437.46,
+        "usd_per_day": -24.76,
+        "days_live": 49.2
+      }
+    ],
+    "totals_w24_volspike_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": -0.82,
+        "pnl_7d": -0.82,
+        "usd_per_day": -0.22,
+        "days_live": 3.6
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": 255.99,
+        "pnl_7d": 255.99,
+        "usd_per_day": 55.21,
+        "days_live": 4.6
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 81.67,
+        "pnl_7d": 81.67,
+        "usd_per_day": 14.49,
+        "days_live": 5.6
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 265.61,
+        "pnl_7d": 265.61,
+        "usd_per_day": 40.02,
+        "days_live": 6.6
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 437.89,
+        "pnl_7d": 437.89,
+        "usd_per_day": 57.34,
+        "days_live": 7.6
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 448.85,
+        "pnl_7d": 633.12,
+        "usd_per_day": 51.97,
+        "days_live": 8.6
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": -425.6,
+        "pnl_7d": 37.17,
+        "usd_per_day": -44.17,
+        "days_live": 9.6
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": -667.72,
+        "pnl_7d": -666.9,
+        "usd_per_day": -62.78,
+        "days_live": 10.6
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": -648.3,
+        "pnl_7d": -904.29,
+        "usd_per_day": -55.71,
+        "days_live": 11.6
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": -606.19,
+        "pnl_7d": -687.86,
+        "usd_per_day": -47.97,
+        "days_live": 12.6
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": -574.66,
+        "pnl_7d": -840.27,
+        "usd_per_day": -42.14,
+        "days_live": 13.6
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": -426.03,
+        "pnl_7d": -863.92,
+        "usd_per_day": -29.11,
+        "days_live": 14.6
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": -497.34,
+        "pnl_7d": -946.19,
+        "usd_per_day": -31.81,
+        "days_live": 15.6
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": -93.83,
+        "pnl_7d": 331.77,
+        "usd_per_day": -5.64,
+        "days_live": 16.6
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": -291.74,
+        "pnl_7d": 375.98,
+        "usd_per_day": -16.54,
+        "days_live": 17.6
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": -129.87,
+        "pnl_7d": 518.42,
+        "usd_per_day": -6.97,
+        "days_live": 18.6
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": -522.02,
+        "pnl_7d": 84.18,
+        "usd_per_day": -26.58,
+        "days_live": 19.6
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": -58.86,
+        "pnl_7d": 515.8,
+        "usd_per_day": -2.85,
+        "days_live": 20.6
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": -76.27,
+        "pnl_7d": 349.77,
+        "usd_per_day": -3.52,
+        "days_live": 21.6
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": -42.58,
+        "pnl_7d": 454.75,
+        "usd_per_day": -1.88,
+        "days_live": 22.6
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": -312.83,
+        "pnl_7d": 16.03,
+        "usd_per_day": -13.52,
+        "days_live": 23.1
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": -132.88,
+        "pnl_7d": 158.86,
+        "usd_per_day": -5.39,
+        "days_live": 24.6
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": -234.02,
+        "pnl_7d": -104.15,
+        "usd_per_day": -9.13,
+        "days_live": 25.6
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": -234.02,
+        "pnl_7d": 288.0,
+        "usd_per_day": -8.79,
+        "days_live": 26.6
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": -179.57,
+        "pnl_7d": -120.71,
+        "usd_per_day": -6.5,
+        "days_live": 27.6
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": -73.13,
+        "pnl_7d": 3.13,
+        "usd_per_day": -2.55,
+        "days_live": 28.6
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 103.72,
+        "pnl_7d": 146.3,
+        "usd_per_day": 3.5,
+        "days_live": 29.6
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 231.65,
+        "pnl_7d": 452.2,
+        "usd_per_day": 7.56,
+        "days_live": 30.6
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": 378.3,
+        "pnl_7d": 511.18,
+        "usd_per_day": 11.96,
+        "days_live": 31.6
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 491.39,
+        "pnl_7d": 725.41,
+        "usd_per_day": 15.06,
+        "days_live": 32.6
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 361.23,
+        "pnl_7d": 595.25,
+        "usd_per_day": 10.74,
+        "days_live": 33.6
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 386.76,
+        "pnl_7d": 566.33,
+        "usd_per_day": 11.17,
+        "days_live": 34.6
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 410.86,
+        "pnl_7d": 483.99,
+        "usd_per_day": 11.53,
+        "days_live": 35.6
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 309.76,
+        "pnl_7d": 206.04,
+        "usd_per_day": 8.45,
+        "days_live": 36.6
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": -326.76,
+        "pnl_7d": -558.41,
+        "usd_per_day": -8.68,
+        "days_live": 37.6
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 40.92,
+        "pnl_7d": -337.37,
+        "usd_per_day": 1.06,
+        "days_live": 38.6
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 129.03,
+        "pnl_7d": -362.36,
+        "usd_per_day": 3.26,
+        "days_live": 39.6
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": -30.86,
+        "pnl_7d": -392.09,
+        "usd_per_day": -0.76,
+        "days_live": 40.6
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 314.4,
+        "pnl_7d": -72.37,
+        "usd_per_day": 7.55,
+        "days_live": 41.6
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 177.41,
+        "pnl_7d": -233.45,
+        "usd_per_day": 4.16,
+        "days_live": 42.6
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 259.59,
+        "pnl_7d": -50.17,
+        "usd_per_day": 5.95,
+        "days_live": 43.6
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 369.31,
+        "pnl_7d": 696.07,
+        "usd_per_day": 8.37,
+        "days_live": 44.1
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 369.31,
+        "pnl_7d": 328.39,
+        "usd_per_day": 8.09,
+        "days_live": 45.6
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 166.46,
+        "pnl_7d": 37.43,
+        "usd_per_day": 3.57,
+        "days_live": 46.6
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 166.46,
+        "pnl_7d": 197.33,
+        "usd_per_day": 3.49,
+        "days_live": 47.6
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 356.95,
+        "pnl_7d": 42.55,
+        "usd_per_day": 7.34,
+        "days_live": 48.6
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 387.32,
+        "pnl_7d": 209.92,
+        "usd_per_day": 7.8,
+        "days_live": 49.6
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 125.18,
+        "pnl_7d": -134.41,
+        "usd_per_day": 2.47,
+        "days_live": 50.6
+      }
+    ],
+    "football_totals_2h_9799": [
+      {
+        "date": "2026-10-19",
+        "pnl": -184.47,
+        "pnl_7d": -170.22,
+        "usd_per_day": -17.93,
+        "days_live": 10.3
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": -143.77,
+        "pnl_7d": -180.23,
+        "usd_per_day": -12.74,
+        "days_live": 11.3
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": -80.28,
+        "pnl_7d": -174.27,
+        "usd_per_day": -6.53,
+        "days_live": 12.3
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": -26.92,
+        "pnl_7d": 115.65,
+        "usd_per_day": -2.03,
+        "days_live": 13.3
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": -77.8,
+        "pnl_7d": 15.32,
+        "usd_per_day": -5.45,
+        "days_live": 14.3
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": -36.05,
+        "pnl_7d": 192.45,
+        "usd_per_day": -2.36,
+        "days_live": 15.3
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 23.82,
+        "pnl_7d": 160.9,
+        "usd_per_day": 1.46,
+        "days_live": 16.3
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 0.06,
+        "pnl_7d": 184.53,
+        "usd_per_day": 0.0,
+        "days_live": 17.3
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 14.25,
+        "pnl_7d": 158.02,
+        "usd_per_day": 0.78,
+        "days_live": 18.3
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": -29.36,
+        "pnl_7d": 50.92,
+        "usd_per_day": -1.52,
+        "days_live": 19.3
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 39.99,
+        "pnl_7d": 66.91,
+        "usd_per_day": 1.97,
+        "days_live": 20.3
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 60.6,
+        "pnl_7d": 138.4,
+        "usd_per_day": 2.85,
+        "days_live": 21.3
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": -97.88,
+        "pnl_7d": -61.83,
+        "usd_per_day": -4.39,
+        "days_live": 22.3
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": -34.62,
+        "pnl_7d": -58.44,
+        "usd_per_day": -1.49,
+        "days_live": 23.3
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 39.47,
+        "pnl_7d": 39.41,
+        "usd_per_day": 1.63,
+        "days_live": 24.3
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 70.51,
+        "pnl_7d": 56.26,
+        "usd_per_day": 2.79,
+        "days_live": 25.3
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": -2.67,
+        "pnl_7d": 26.69,
+        "usd_per_day": -0.1,
+        "days_live": 26.3
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": -57.73,
+        "pnl_7d": -97.72,
+        "usd_per_day": -2.12,
+        "days_live": 27.3
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": -22.76,
+        "pnl_7d": -83.36,
+        "usd_per_day": -0.8,
+        "days_live": 28.3
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": -69.71,
+        "pnl_7d": 28.17,
+        "usd_per_day": -2.38,
+        "days_live": 29.3
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": -31.5,
+        "pnl_7d": 12.47,
+        "usd_per_day": -1.06,
+        "days_live": 29.8
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": -31.5,
+        "pnl_7d": -70.97,
+        "usd_per_day": -1.01,
+        "days_live": 31.3
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": -21.14,
+        "pnl_7d": -91.65,
+        "usd_per_day": -0.65,
+        "days_live": 32.3
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": -111.61,
+        "pnl_7d": -108.94,
+        "usd_per_day": -3.35,
+        "days_live": 33.3
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": -108.51,
+        "pnl_7d": -50.78,
+        "usd_per_day": -3.16,
+        "days_live": 34.3
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": -105.77,
+        "pnl_7d": -83.01,
+        "usd_per_day": -3.0,
+        "days_live": 35.3
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": -84.03,
+        "pnl_7d": -14.32,
+        "usd_per_day": -2.32,
+        "days_live": 36.3
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": -40.82,
+        "pnl_7d": -9.32,
+        "usd_per_day": -1.09,
+        "days_live": 37.3
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": -20.18,
+        "pnl_7d": 11.31,
+        "usd_per_day": -0.53,
+        "days_live": 38.3
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": -5.79,
+        "pnl_7d": 15.35,
+        "usd_per_day": -0.15,
+        "days_live": 39.3
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 1.39,
+        "pnl_7d": 112.99,
+        "usd_per_day": 0.03,
+        "days_live": 40.3
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 16.41,
+        "pnl_7d": 124.92,
+        "usd_per_day": 0.4,
+        "days_live": 41.3
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 20.69,
+        "pnl_7d": 126.46,
+        "usd_per_day": 0.49,
+        "days_live": 42.3
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 48.06,
+        "pnl_7d": 132.08,
+        "usd_per_day": 1.11,
+        "days_live": 43.3
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": -1.14,
+        "pnl_7d": 39.67,
+        "usd_per_day": -0.03,
+        "days_live": 44.3
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": -27.66,
+        "pnl_7d": -7.48,
+        "usd_per_day": -0.61,
+        "days_live": 45.3
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": -12.96,
+        "pnl_7d": -7.17,
+        "usd_per_day": -0.28,
+        "days_live": 46.3
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 0.9,
+        "pnl_7d": -0.49,
+        "usd_per_day": 0.02,
+        "days_live": 47.3
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 18.16,
+        "pnl_7d": 1.76,
+        "usd_per_day": 0.38,
+        "days_live": 48.3
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 58.13,
+        "pnl_7d": 37.44,
+        "usd_per_day": 1.18,
+        "days_live": 49.3
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 94.22,
+        "pnl_7d": 46.16,
+        "usd_per_day": 1.87,
+        "days_live": 50.3
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 105.3,
+        "pnl_7d": 109.39,
+        "usd_per_day": 2.07,
+        "days_live": 50.8
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 105.3,
+        "pnl_7d": 132.96,
+        "usd_per_day": 2.01,
+        "days_live": 52.3
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 116.4,
+        "pnl_7d": 129.37,
+        "usd_per_day": 2.18,
+        "days_live": 53.3
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 117.75,
+        "pnl_7d": 111.82,
+        "usd_per_day": 2.17,
+        "days_live": 54.3
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 140.84,
+        "pnl_7d": 122.68,
+        "usd_per_day": 2.55,
+        "days_live": 55.3
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 144.03,
+        "pnl_7d": 85.9,
+        "usd_per_day": 2.56,
+        "days_live": 56.3
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 156.59,
+        "pnl_7d": 62.37,
+        "usd_per_day": 2.73,
+        "days_live": 57.3
+      }
+    ],
+    "dual_wing_nba_b2": [
+      {
+        "date": "2026-10-19",
+        "pnl": -31.86,
+        "pnl_7d": -31.86,
+        "usd_per_day": -8.02,
+        "days_live": 4.0
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": -31.86,
+        "pnl_7d": -31.86,
+        "usd_per_day": -6.41,
+        "days_live": 5.0
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": -39.74,
+        "pnl_7d": -39.74,
+        "usd_per_day": -6.65,
+        "days_live": 6.0
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": -15.13,
+        "pnl_7d": -15.13,
+        "usd_per_day": -2.17,
+        "days_live": 7.0
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": -55.87,
+        "pnl_7d": -24.02,
+        "usd_per_day": -7.01,
+        "days_live": 8.0
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": -133.29,
+        "pnl_7d": -101.44,
+        "usd_per_day": -14.86,
+        "days_live": 9.0
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": -47.07,
+        "pnl_7d": -15.22,
+        "usd_per_day": -4.72,
+        "days_live": 10.0
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": -80.45,
+        "pnl_7d": -48.59,
+        "usd_per_day": -7.33,
+        "days_live": 11.0
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": -71.18,
+        "pnl_7d": -39.33,
+        "usd_per_day": -5.95,
+        "days_live": 12.0
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": -69.99,
+        "pnl_7d": -30.25,
+        "usd_per_day": -5.4,
+        "days_live": 13.0
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": -39.81,
+        "pnl_7d": -24.67,
+        "usd_per_day": -2.85,
+        "days_live": 14.0
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 6.39,
+        "pnl_7d": 62.26,
+        "usd_per_day": 0.43,
+        "days_live": 15.0
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 115.05,
+        "pnl_7d": 248.34,
+        "usd_per_day": 7.2,
+        "days_live": 16.0
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 119.75,
+        "pnl_7d": 166.82,
+        "usd_per_day": 7.06,
+        "days_live": 17.0
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 75.76,
+        "pnl_7d": 156.21,
+        "usd_per_day": 4.22,
+        "days_live": 18.0
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 198.27,
+        "pnl_7d": 269.45,
+        "usd_per_day": 10.45,
+        "days_live": 19.0
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 198.27,
+        "pnl_7d": 268.26,
+        "usd_per_day": 9.93,
+        "days_live": 20.0
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 261.86,
+        "pnl_7d": 301.67,
+        "usd_per_day": 12.49,
+        "days_live": 21.0
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": 256.83,
+        "pnl_7d": 250.44,
+        "usd_per_day": 11.69,
+        "days_live": 22.0
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": 295.38,
+        "pnl_7d": 180.33,
+        "usd_per_day": 12.86,
+        "days_live": 23.0
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": 295.38,
+        "pnl_7d": 180.33,
+        "usd_per_day": 12.58,
+        "days_live": 23.5
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": 280.55,
+        "pnl_7d": 204.79,
+        "usd_per_day": 11.23,
+        "days_live": 25.0
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": 281.91,
+        "pnl_7d": 83.65,
+        "usd_per_day": 10.85,
+        "days_live": 26.0
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 281.91,
+        "pnl_7d": 83.65,
+        "usd_per_day": 10.45,
+        "days_live": 27.0
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": 301.37,
+        "pnl_7d": 39.51,
+        "usd_per_day": 10.77,
+        "days_live": 28.0
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": 379.69,
+        "pnl_7d": 122.86,
+        "usd_per_day": 13.11,
+        "days_live": 29.0
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 307.88,
+        "pnl_7d": 12.5,
+        "usd_per_day": 10.27,
+        "days_live": 30.0
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 294.92,
+        "pnl_7d": 14.37,
+        "usd_per_day": 9.52,
+        "days_live": 31.0
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": 254.43,
+        "pnl_7d": -26.11,
+        "usd_per_day": 7.96,
+        "days_live": 32.0
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 343.38,
+        "pnl_7d": 61.47,
+        "usd_per_day": 10.41,
+        "days_live": 33.0
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 327.36,
+        "pnl_7d": 45.45,
+        "usd_per_day": 9.64,
+        "days_live": 34.0
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 273.61,
+        "pnl_7d": -27.76,
+        "usd_per_day": 7.82,
+        "days_live": 35.0
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 279.56,
+        "pnl_7d": -100.12,
+        "usd_per_day": 7.77,
+        "days_live": 36.0
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 227.01,
+        "pnl_7d": -80.88,
+        "usd_per_day": 6.14,
+        "days_live": 37.0
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": 199.51,
+        "pnl_7d": -95.41,
+        "usd_per_day": 5.25,
+        "days_live": 38.0
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 237.03,
+        "pnl_7d": -17.4,
+        "usd_per_day": 6.08,
+        "days_live": 39.0
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 139.25,
+        "pnl_7d": -204.14,
+        "usd_per_day": 3.48,
+        "days_live": 40.0
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 139.25,
+        "pnl_7d": -188.12,
+        "usd_per_day": 3.4,
+        "days_live": 41.0
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 139.25,
+        "pnl_7d": -134.36,
+        "usd_per_day": 3.32,
+        "days_live": 42.0
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 139.25,
+        "pnl_7d": -140.32,
+        "usd_per_day": 3.24,
+        "days_live": 43.0
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 187.69,
+        "pnl_7d": -39.32,
+        "usd_per_day": 4.27,
+        "days_live": 44.0
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 187.69,
+        "pnl_7d": -39.32,
+        "usd_per_day": 4.22,
+        "days_live": 44.5
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 253.74,
+        "pnl_7d": 16.71,
+        "usd_per_day": 5.52,
+        "days_live": 46.0
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 204.86,
+        "pnl_7d": 65.62,
+        "usd_per_day": 4.36,
+        "days_live": 47.0
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 204.86,
+        "pnl_7d": 65.62,
+        "usd_per_day": 4.27,
+        "days_live": 48.0
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 178.77,
+        "pnl_7d": 39.53,
+        "usd_per_day": 3.65,
+        "days_live": 49.0
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 178.77,
+        "pnl_7d": 39.53,
+        "usd_per_day": 3.58,
+        "days_live": 50.0
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 143.24,
+        "pnl_7d": -44.45,
+        "usd_per_day": 2.81,
+        "days_live": 51.0
+      }
+    ],
+    "gm6284_w72_lb24_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": -802.38,
+        "pnl_7d": -802.38,
+        "usd_per_day": -312.31,
+        "days_live": 2.6
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": -705.03,
+        "pnl_7d": -705.03,
+        "usd_per_day": -197.53,
+        "days_live": 3.6
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": -597.13,
+        "pnl_7d": -597.13,
+        "usd_per_day": -130.69,
+        "days_live": 4.6
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": -384.69,
+        "pnl_7d": -384.69,
+        "usd_per_day": -69.07,
+        "days_live": 5.6
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": -529.34,
+        "pnl_7d": -529.34,
+        "usd_per_day": -80.58,
+        "days_live": 6.6
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": -560.61,
+        "pnl_7d": -560.61,
+        "usd_per_day": -74.07,
+        "days_live": 7.6
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": -609.44,
+        "pnl_7d": -433.86,
+        "usd_per_day": -71.12,
+        "days_live": 8.6
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": -657.24,
+        "pnl_7d": 107.65,
+        "usd_per_day": -68.68,
+        "days_live": 9.6
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": -589.53,
+        "pnl_7d": 115.49,
+        "usd_per_day": -55.78,
+        "days_live": 10.6
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": -500.79,
+        "pnl_7d": 96.35,
+        "usd_per_day": -43.29,
+        "days_live": 11.6
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": -377.18,
+        "pnl_7d": 7.51,
+        "usd_per_day": -30.01,
+        "days_live": 12.6
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": -274.67,
+        "pnl_7d": 254.67,
+        "usd_per_day": -20.24,
+        "days_live": 13.6
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": -165.97,
+        "pnl_7d": 394.64,
+        "usd_per_day": -11.39,
+        "days_live": 14.6
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 39.21,
+        "pnl_7d": 648.65,
+        "usd_per_day": 2.52,
+        "days_live": 15.6
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 176.4,
+        "pnl_7d": 833.64,
+        "usd_per_day": 10.65,
+        "days_live": 16.6
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 191.06,
+        "pnl_7d": 780.59,
+        "usd_per_day": 10.87,
+        "days_live": 17.6
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 410.7,
+        "pnl_7d": 911.48,
+        "usd_per_day": 22.12,
+        "days_live": 18.6
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 509.17,
+        "pnl_7d": 886.35,
+        "usd_per_day": 26.02,
+        "days_live": 19.6
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": 612.52,
+        "pnl_7d": 887.19,
+        "usd_per_day": 29.78,
+        "days_live": 20.6
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": 669.54,
+        "pnl_7d": 835.51,
+        "usd_per_day": 31.04,
+        "days_live": 21.6
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": 665.91,
+        "pnl_7d": 608.02,
+        "usd_per_day": 30.17,
+        "days_live": 22.1
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": 665.91,
+        "pnl_7d": 452.01,
+        "usd_per_day": 28.25,
+        "days_live": 23.6
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": 428.79,
+        "pnl_7d": 237.74,
+        "usd_per_day": 17.45,
+        "days_live": 24.6
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 599.31,
+        "pnl_7d": 188.61,
+        "usd_per_day": 23.44,
+        "days_live": 25.6
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": 705.84,
+        "pnl_7d": 196.68,
+        "usd_per_day": 26.57,
+        "days_live": 26.6
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": 789.23,
+        "pnl_7d": 176.71,
+        "usd_per_day": 28.63,
+        "days_live": 27.6
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 640.67,
+        "pnl_7d": -28.87,
+        "usd_per_day": 22.43,
+        "days_live": 28.6
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 722.68,
+        "pnl_7d": 204.05,
+        "usd_per_day": 24.44,
+        "days_live": 29.6
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": 892.09,
+        "pnl_7d": 463.29,
+        "usd_per_day": 29.18,
+        "days_live": 30.6
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 1070.33,
+        "pnl_7d": 641.53,
+        "usd_per_day": 33.9,
+        "days_live": 31.6
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 748.37,
+        "pnl_7d": 125.06,
+        "usd_per_day": 22.98,
+        "days_live": 32.6
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 881.18,
+        "pnl_7d": 175.34,
+        "usd_per_day": 26.25,
+        "days_live": 33.6
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 713.98,
+        "pnl_7d": -75.25,
+        "usd_per_day": 20.65,
+        "days_live": 34.6
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 530.94,
+        "pnl_7d": -109.73,
+        "usd_per_day": 14.93,
+        "days_live": 35.6
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": 491.53,
+        "pnl_7d": -231.15,
+        "usd_per_day": 13.44,
+        "days_live": 36.6
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 608.02,
+        "pnl_7d": -284.07,
+        "usd_per_day": 16.18,
+        "days_live": 37.6
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 298.6,
+        "pnl_7d": -771.73,
+        "usd_per_day": 7.74,
+        "days_live": 38.6
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 258.83,
+        "pnl_7d": -489.54,
+        "usd_per_day": 6.54,
+        "days_live": 39.6
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 330.97,
+        "pnl_7d": -550.21,
+        "usd_per_day": 8.16,
+        "days_live": 40.6
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 474.39,
+        "pnl_7d": -137.83,
+        "usd_per_day": 11.41,
+        "days_live": 41.6
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 285.39,
+        "pnl_7d": -245.55,
+        "usd_per_day": 6.7,
+        "days_live": 42.6
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 180.27,
+        "pnl_7d": -347.09,
+        "usd_per_day": 4.19,
+        "days_live": 43.1
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 279.97,
+        "pnl_7d": -328.05,
+        "usd_per_day": 6.28,
+        "days_live": 44.6
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 279.97,
+        "pnl_7d": 37.41,
+        "usd_per_day": 6.14,
+        "days_live": 45.6
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 19.26,
+        "pnl_7d": -239.57,
+        "usd_per_day": 0.41,
+        "days_live": 46.6
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": -88.62,
+        "pnl_7d": -419.59,
+        "usd_per_day": -1.86,
+        "days_live": 47.6
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": -286.68,
+        "pnl_7d": -761.07,
+        "usd_per_day": -5.9,
+        "days_live": 48.6
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": -262.68,
+        "pnl_7d": -548.07,
+        "usd_per_day": -5.3,
+        "days_live": 49.6
+      }
+    ],
+    "sports_lines_nfl_6h_9099": [
+      {
+        "date": "2026-10-19",
+        "pnl": 110.47,
+        "pnl_7d": 110.47,
+        "usd_per_day": 26.92,
+        "days_live": 4.1
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": 119.62,
+        "pnl_7d": 119.62,
+        "usd_per_day": 23.44,
+        "days_live": 5.1
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 119.62,
+        "pnl_7d": 119.62,
+        "usd_per_day": 19.6,
+        "days_live": 6.1
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 119.62,
+        "pnl_7d": 119.62,
+        "usd_per_day": 16.84,
+        "days_live": 7.1
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 138.25,
+        "pnl_7d": 117.41,
+        "usd_per_day": 17.06,
+        "days_live": 8.1
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 138.25,
+        "pnl_7d": 117.41,
+        "usd_per_day": 15.19,
+        "days_live": 9.1
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 138.25,
+        "pnl_7d": 117.41,
+        "usd_per_day": 13.68,
+        "days_live": 10.1
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 88.03,
+        "pnl_7d": -22.44,
+        "usd_per_day": 7.93,
+        "days_live": 11.1
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 95.35,
+        "pnl_7d": -24.27,
+        "usd_per_day": 7.88,
+        "days_live": 12.1
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": 95.35,
+        "pnl_7d": -24.27,
+        "usd_per_day": 7.28,
+        "days_live": 13.1
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 95.35,
+        "pnl_7d": -24.27,
+        "usd_per_day": 6.76,
+        "days_live": 14.1
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 113.47,
+        "pnl_7d": -24.78,
+        "usd_per_day": 7.51,
+        "days_live": 15.1
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 113.47,
+        "pnl_7d": -24.78,
+        "usd_per_day": 7.05,
+        "days_live": 16.1
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 113.47,
+        "pnl_7d": -24.78,
+        "usd_per_day": 6.63,
+        "days_live": 17.1
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 76.94,
+        "pnl_7d": -11.09,
+        "usd_per_day": 4.25,
+        "days_live": 18.1
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": -8.61,
+        "pnl_7d": -103.96,
+        "usd_per_day": -0.45,
+        "days_live": 19.1
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": -8.61,
+        "pnl_7d": -103.96,
+        "usd_per_day": -0.43,
+        "days_live": 20.1
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": -8.61,
+        "pnl_7d": -103.96,
+        "usd_per_day": -0.41,
+        "days_live": 21.1
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": -2.35,
+        "pnl_7d": -115.82,
+        "usd_per_day": -0.11,
+        "days_live": 22.1
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": -2.35,
+        "pnl_7d": -115.82,
+        "usd_per_day": -0.1,
+        "days_live": 23.1
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": -2.35,
+        "pnl_7d": -115.82,
+        "usd_per_day": -0.1,
+        "days_live": 23.6
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": -2.35,
+        "pnl_7d": -79.29,
+        "usd_per_day": -0.09,
+        "days_live": 25.1
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": 15.22,
+        "pnl_7d": 23.83,
+        "usd_per_day": 0.58,
+        "days_live": 26.1
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 15.22,
+        "pnl_7d": 23.83,
+        "usd_per_day": 0.56,
+        "days_live": 27.1
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": 15.22,
+        "pnl_7d": 23.83,
+        "usd_per_day": 0.54,
+        "days_live": 28.1
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": 33.92,
+        "pnl_7d": 36.27,
+        "usd_per_day": 1.17,
+        "days_live": 29.1
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 33.92,
+        "pnl_7d": 36.27,
+        "usd_per_day": 1.13,
+        "days_live": 30.1
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 33.92,
+        "pnl_7d": 36.27,
+        "usd_per_day": 1.09,
+        "days_live": 31.1
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": -48.14,
+        "pnl_7d": -45.78,
+        "usd_per_day": -1.5,
+        "days_live": 32.1
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": -31.23,
+        "pnl_7d": -46.45,
+        "usd_per_day": -0.94,
+        "days_live": 33.1
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": -31.23,
+        "pnl_7d": -46.45,
+        "usd_per_day": -0.92,
+        "days_live": 34.1
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": -31.23,
+        "pnl_7d": -46.45,
+        "usd_per_day": -0.89,
+        "days_live": 35.1
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": -17.93,
+        "pnl_7d": -51.85,
+        "usd_per_day": -0.5,
+        "days_live": 36.1
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": -17.93,
+        "pnl_7d": -51.85,
+        "usd_per_day": -0.48,
+        "days_live": 37.1
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": -17.93,
+        "pnl_7d": -51.85,
+        "usd_per_day": -0.47,
+        "days_live": 38.1
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": -21.64,
+        "pnl_7d": 26.49,
+        "usd_per_day": -0.55,
+        "days_live": 39.1
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": -10.33,
+        "pnl_7d": 20.91,
+        "usd_per_day": -0.26,
+        "days_live": 40.1
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": -10.33,
+        "pnl_7d": 20.91,
+        "usd_per_day": -0.25,
+        "days_live": 41.1
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 10.53,
+        "pnl_7d": 41.76,
+        "usd_per_day": 0.25,
+        "days_live": 42.1
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 49.24,
+        "pnl_7d": 67.17,
+        "usd_per_day": 1.14,
+        "days_live": 43.1
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 49.24,
+        "pnl_7d": 67.17,
+        "usd_per_day": 1.12,
+        "days_live": 44.1
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 49.24,
+        "pnl_7d": 67.17,
+        "usd_per_day": 1.1,
+        "days_live": 44.6
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 49.24,
+        "pnl_7d": 70.88,
+        "usd_per_day": 1.07,
+        "days_live": 46.1
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 66.42,
+        "pnl_7d": 76.74,
+        "usd_per_day": 1.41,
+        "days_live": 47.1
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 66.42,
+        "pnl_7d": 76.74,
+        "usd_per_day": 1.38,
+        "days_live": 48.1
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 66.42,
+        "pnl_7d": 55.89,
+        "usd_per_day": 1.35,
+        "days_live": 49.1
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 76.37,
+        "pnl_7d": 27.13,
+        "usd_per_day": 1.52,
+        "days_live": 50.1
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 76.37,
+        "pnl_7d": 27.13,
+        "usd_per_day": 1.49,
+        "days_live": 51.1
+      }
+    ],
+    "intl_favourite_dip_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": null,
+        "days_live": null
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 0.0,
+        "pnl_7d": 0.0,
+        "usd_per_day": 0.0,
+        "days_live": 1.3
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": 15.58,
+        "pnl_7d": 15.58,
+        "usd_per_day": 6.76,
+        "days_live": 2.3
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": 15.58,
+        "pnl_7d": 15.58,
+        "usd_per_day": 4.71,
+        "days_live": 3.3
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 102.4,
+        "pnl_7d": 102.4,
+        "usd_per_day": 23.78,
+        "days_live": 4.3
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 102.4,
+        "pnl_7d": 102.4,
+        "usd_per_day": 19.3,
+        "days_live": 5.3
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": 159.28,
+        "pnl_7d": 159.28,
+        "usd_per_day": 25.26,
+        "days_live": 6.3
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 159.28,
+        "pnl_7d": 159.28,
+        "usd_per_day": 21.8,
+        "days_live": 7.3
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 256.69,
+        "pnl_7d": 256.69,
+        "usd_per_day": 30.91,
+        "days_live": 8.3
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 256.69,
+        "pnl_7d": 241.12,
+        "usd_per_day": 27.58,
+        "days_live": 9.3
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 256.69,
+        "pnl_7d": 241.12,
+        "usd_per_day": 24.91,
+        "days_live": 10.3
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 256.69,
+        "pnl_7d": 154.3,
+        "usd_per_day": 22.7,
+        "days_live": 11.3
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": 256.69,
+        "pnl_7d": 154.3,
+        "usd_per_day": 20.86,
+        "days_live": 12.3
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 256.69,
+        "pnl_7d": 97.42,
+        "usd_per_day": 19.29,
+        "days_live": 13.3
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 256.69,
+        "pnl_7d": 97.42,
+        "usd_per_day": 17.94,
+        "days_live": 14.3
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 16.77,
+        "days_live": 15.3
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 15.74,
+        "days_live": 16.3
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 14.83,
+        "days_live": 17.3
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 14.02,
+        "days_live": 18.3
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 13.65,
+        "days_live": 18.8
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 12.64,
+        "days_live": 20.3
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 12.05,
+        "days_live": 21.3
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 256.69,
+        "pnl_7d": 0.0,
+        "usd_per_day": 11.51,
+        "days_live": 22.3
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 311.14,
+        "pnl_7d": 54.45,
+        "usd_per_day": 13.35,
+        "days_live": 23.3
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 311.14,
+        "pnl_7d": 54.45,
+        "usd_per_day": 12.8,
+        "days_live": 24.3
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 311.14,
+        "pnl_7d": 54.45,
+        "usd_per_day": 12.3,
+        "days_live": 25.3
+      }
+    ],
+    "sp_other_w72_highc_dip_hold": [
+      {
+        "date": "2026-10-19",
+        "pnl": 999.06,
+        "pnl_7d": 999.06,
+        "usd_per_day": 217.29,
+        "days_live": 4.6
+      },
+      {
+        "date": "2026-10-20",
+        "pnl": 1114.8,
+        "pnl_7d": 1114.8,
+        "usd_per_day": 199.15,
+        "days_live": 5.6
+      },
+      {
+        "date": "2026-10-21",
+        "pnl": 1265.05,
+        "pnl_7d": 1265.05,
+        "usd_per_day": 191.74,
+        "days_live": 6.6
+      },
+      {
+        "date": "2026-10-22",
+        "pnl": 1423.06,
+        "pnl_7d": 1423.06,
+        "usd_per_day": 187.3,
+        "days_live": 7.6
+      },
+      {
+        "date": "2026-10-23",
+        "pnl": 1499.66,
+        "pnl_7d": 1079.35,
+        "usd_per_day": 174.42,
+        "days_live": 8.6
+      },
+      {
+        "date": "2026-10-24",
+        "pnl": 1675.13,
+        "pnl_7d": 1098.49,
+        "usd_per_day": 174.53,
+        "days_live": 9.6
+      },
+      {
+        "date": "2026-10-25",
+        "pnl": 1501.33,
+        "pnl_7d": 531.02,
+        "usd_per_day": 141.66,
+        "days_live": 10.6
+      },
+      {
+        "date": "2026-10-26",
+        "pnl": 1619.68,
+        "pnl_7d": 620.62,
+        "usd_per_day": 139.65,
+        "days_live": 11.6
+      },
+      {
+        "date": "2026-10-27",
+        "pnl": 1660.44,
+        "pnl_7d": 545.65,
+        "usd_per_day": 131.8,
+        "days_live": 12.6
+      },
+      {
+        "date": "2026-10-28",
+        "pnl": 1702.08,
+        "pnl_7d": 437.04,
+        "usd_per_day": 125.17,
+        "days_live": 13.6
+      },
+      {
+        "date": "2026-10-29",
+        "pnl": 1813.54,
+        "pnl_7d": 390.48,
+        "usd_per_day": 124.23,
+        "days_live": 14.6
+      },
+      {
+        "date": "2026-10-30",
+        "pnl": 1951.37,
+        "pnl_7d": 451.71,
+        "usd_per_day": 125.11,
+        "days_live": 15.6
+      },
+      {
+        "date": "2026-10-31",
+        "pnl": 1933.12,
+        "pnl_7d": 257.99,
+        "usd_per_day": 116.47,
+        "days_live": 16.6
+      },
+      {
+        "date": "2026-11-01",
+        "pnl": 1778.76,
+        "pnl_7d": 277.43,
+        "usd_per_day": 101.08,
+        "days_live": 17.6
+      },
+      {
+        "date": "2026-11-02",
+        "pnl": 1778.76,
+        "pnl_7d": 159.08,
+        "usd_per_day": 95.64,
+        "days_live": 18.6
+      },
+      {
+        "date": "2026-11-03",
+        "pnl": 1807.48,
+        "pnl_7d": 147.04,
+        "usd_per_day": 92.23,
+        "days_live": 19.6
+      },
+      {
+        "date": "2026-11-04",
+        "pnl": 1892.35,
+        "pnl_7d": 190.26,
+        "usd_per_day": 91.87,
+        "days_live": 20.6
+      },
+      {
+        "date": "2026-11-05",
+        "pnl": 1748.14,
+        "pnl_7d": -65.41,
+        "usd_per_day": 80.94,
+        "days_live": 21.6
+      },
+      {
+        "date": "2026-11-06",
+        "pnl": 1718.83,
+        "pnl_7d": -232.54,
+        "usd_per_day": 76.06,
+        "days_live": 22.6
+      },
+      {
+        "date": "2026-11-07",
+        "pnl": 1617.31,
+        "pnl_7d": -315.81,
+        "usd_per_day": 68.54,
+        "days_live": 23.6
+      },
+      {
+        "date": "2026-11-08",
+        "pnl": 1597.51,
+        "pnl_7d": -282.3,
+        "usd_per_day": 66.29,
+        "days_live": 24.1
+      },
+      {
+        "date": "2026-11-09",
+        "pnl": 1553.2,
+        "pnl_7d": -225.56,
+        "usd_per_day": 60.68,
+        "days_live": 25.6
+      },
+      {
+        "date": "2026-11-10",
+        "pnl": 1553.2,
+        "pnl_7d": -254.28,
+        "usd_per_day": 58.4,
+        "days_live": 26.6
+      },
+      {
+        "date": "2026-11-11",
+        "pnl": 1536.43,
+        "pnl_7d": -355.92,
+        "usd_per_day": 55.67,
+        "days_live": 27.6
+      },
+      {
+        "date": "2026-11-12",
+        "pnl": 1624.16,
+        "pnl_7d": -123.98,
+        "usd_per_day": 56.79,
+        "days_live": 28.6
+      },
+      {
+        "date": "2026-11-13",
+        "pnl": 1837.49,
+        "pnl_7d": 118.65,
+        "usd_per_day": 62.08,
+        "days_live": 29.6
+      },
+      {
+        "date": "2026-11-14",
+        "pnl": 1779.36,
+        "pnl_7d": 162.05,
+        "usd_per_day": 58.15,
+        "days_live": 30.6
+      },
+      {
+        "date": "2026-11-15",
+        "pnl": 1540.56,
+        "pnl_7d": 103.63,
+        "usd_per_day": 48.76,
+        "days_live": 31.6
+      },
+      {
+        "date": "2026-11-16",
+        "pnl": 1657.47,
+        "pnl_7d": 104.27,
+        "usd_per_day": 50.85,
+        "days_live": 32.6
+      },
+      {
+        "date": "2026-11-17",
+        "pnl": 1707.28,
+        "pnl_7d": 154.08,
+        "usd_per_day": 50.82,
+        "days_live": 33.6
+      },
+      {
+        "date": "2026-11-18",
+        "pnl": 1736.0,
+        "pnl_7d": 199.57,
+        "usd_per_day": 50.18,
+        "days_live": 34.6
+      },
+      {
+        "date": "2026-11-19",
+        "pnl": 1834.29,
+        "pnl_7d": 210.13,
+        "usd_per_day": 51.53,
+        "days_live": 35.6
+      },
+      {
+        "date": "2026-11-20",
+        "pnl": 1709.44,
+        "pnl_7d": -128.05,
+        "usd_per_day": 46.71,
+        "days_live": 36.6
+      },
+      {
+        "date": "2026-11-21",
+        "pnl": 1551.9,
+        "pnl_7d": -227.46,
+        "usd_per_day": 41.28,
+        "days_live": 37.6
+      },
+      {
+        "date": "2026-11-22",
+        "pnl": 1432.4,
+        "pnl_7d": -108.16,
+        "usd_per_day": 37.11,
+        "days_live": 38.6
+      },
+      {
+        "date": "2026-11-23",
+        "pnl": 1517.34,
+        "pnl_7d": -140.13,
+        "usd_per_day": 38.32,
+        "days_live": 39.6
+      },
+      {
+        "date": "2026-11-24",
+        "pnl": 1681.45,
+        "pnl_7d": -25.83,
+        "usd_per_day": 41.42,
+        "days_live": 40.6
+      },
+      {
+        "date": "2026-11-25",
+        "pnl": 1715.29,
+        "pnl_7d": -20.72,
+        "usd_per_day": 41.24,
+        "days_live": 41.6
+      },
+      {
+        "date": "2026-11-26",
+        "pnl": 1756.64,
+        "pnl_7d": -77.65,
+        "usd_per_day": 41.24,
+        "days_live": 42.6
+      },
+      {
+        "date": "2026-11-27",
+        "pnl": 2166.2,
+        "pnl_7d": 456.76,
+        "usd_per_day": 49.69,
+        "days_live": 43.6
+      },
+      {
+        "date": "2026-11-28",
+        "pnl": 2175.4,
+        "pnl_7d": 623.5,
+        "usd_per_day": 48.78,
+        "days_live": 44.6
+      },
+      {
+        "date": "2026-11-29",
+        "pnl": 2175.4,
+        "pnl_7d": 540.3,
+        "usd_per_day": 48.24,
+        "days_live": 45.1
+      },
+      {
+        "date": "2026-11-30",
+        "pnl": 2144.98,
+        "pnl_7d": 627.64,
+        "usd_per_day": 46.03,
+        "days_live": 46.6
+      },
+      {
+        "date": "2026-12-01",
+        "pnl": 2144.98,
+        "pnl_7d": 463.53,
+        "usd_per_day": 45.06,
+        "days_live": 47.6
+      },
+      {
+        "date": "2026-12-02",
+        "pnl": 1985.86,
+        "pnl_7d": 270.57,
+        "usd_per_day": 40.86,
+        "days_live": 48.6
+      },
+      {
+        "date": "2026-12-03",
+        "pnl": 1935.25,
+        "pnl_7d": 178.6,
+        "usd_per_day": 39.02,
+        "days_live": 49.6
+      },
+      {
+        "date": "2026-12-04",
+        "pnl": 1942.8,
+        "pnl_7d": -223.39,
+        "usd_per_day": 38.4,
+        "days_live": 50.6
+      },
+      {
+        "date": "2026-12-05",
+        "pnl": 2036.0,
+        "pnl_7d": -139.41,
+        "usd_per_day": 39.46,
+        "days_live": 51.6
+      }
+    ]
+  },
+  "public": true
+}
