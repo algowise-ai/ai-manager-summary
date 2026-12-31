@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-theme-mode="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>策略池新候選 · 12-01 短名單</title>
+  <script src="vendor/chart.umd.min.js" defer></script>
+  <style>
+    :root { color-scheme: light dark; }
+    html[data-theme="light"] {
+      --bg: #f3f4f6;
+      --fg: #111827;
+      --muted: #3f4b5b;
+      --card: #ffffff;
+      --border: #111827;
+      --accent: #1d4ed8;
+      --accent-2: #9a3412;
+      --good: #047857;
+      --bad: #b91c1c;
+      --warn: #b45309;
+      --chip: #e5e7eb;
+      --gate: #9333ea;
+      --shadow: 0 1px 0 #111827, 0 8px 20px rgba(17,24,39,.08);
+      --plot: #ffffff;
+    }
+    html[data-theme="dark"] {
+      --bg: #0b0f14;
+      --fg: #f8fafc;
+      --muted: #d1d5db;
+      --card: #161d27;
+      --border: #e5e7eb;
+      --accent: #93c5fd;
+      --accent-2: #fdba74;
+      --good: #34d399;
+      --bad: #f87171;
+      --warn: #fbbf24;
+      --chip: #243042;
+      --gate: #d8b4fe;
+      --shadow: 0 1px 0 #e5e7eb, 0 10px 28px rgba(0,0,0,.45);
+      --plot: #0f1620;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans CJK TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.45;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
+      padding: 14px 20px;
+      background: var(--bg);
+      border-bottom: 2px solid var(--border);
+    }
+    h1 { font-size: 1.45rem; margin: 0 0 4px; letter-spacing: .02em; }
+    .sub, .muted { color: var(--muted); }
+    .sub { margin: 0; font-size: .92rem; }
+    .theme-wrap { position: relative; flex: 0 0 auto; }
+    .theme-btn {
+      width: 42px; height: 42px; border: 2px solid var(--border); border-radius: 999px;
+      background: var(--card); color: var(--fg); cursor: pointer;
+      display: grid; place-items: center;
+    }
+    .theme-btn:focus-visible, button:focus-visible, .tab:focus-visible {
+      outline: 3px solid var(--accent); outline-offset: 2px;
+    }
+    .theme-menu {
+      display: none; position: absolute; right: 0; top: 48px; min-width: 148px;
+      background: var(--card); border: 2px solid var(--border); border-radius: 12px;
+      box-shadow: var(--shadow); padding: 6px;
+    }
+    .theme-menu.open { display: block; }
+    .theme-menu button {
+      width: 100%; text-align: left; border: 0; background: transparent;
+      color: var(--fg); padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: .95rem;
+    }
+    .theme-menu button[aria-checked="true"], .theme-menu button:hover { background: var(--chip); }
+    main { padding: 18px 20px 48px; max-width: 1280px; margin: 0 auto; }
+    .banners { display: grid; gap: 10px; margin-bottom: 16px; }
+    .banner {
+      border: 2px solid var(--border); background: var(--card); border-radius: 12px;
+      padding: 10px 14px; font-weight: 650;
+    }
+    .banner.warn { border-color: var(--warn); }
+    .banner.bad { border-color: var(--bad); }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 18px; }
+    .kpi {
+      background: var(--card); border: 2px solid var(--border); border-radius: 12px;
+      padding: 12px 14px; box-shadow: var(--shadow);
+    }
+    .kpi .lbl { font-size: .8rem; color: var(--muted); font-weight: 650; }
+    .kpi .val { font-size: 1.35rem; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 16px; }
+    .tab {
+      border: 2px solid var(--border); background: var(--card); color: var(--fg);
+      border-radius: 999px; padding: 8px 14px; cursor: pointer; font-weight: 700;
+    }
+    .tab[aria-selected="true"] { background: var(--fg); color: var(--bg); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } .topbar { padding: 12px; } }
+    .card {
+      background: var(--card); border: 2px solid var(--border); border-radius: 14px;
+      padding: 14px; box-shadow: var(--shadow);
+    }
+    .card h2, .card h3 { margin: 0 0 8px; }
+    .card h2 { font-size: 1.05rem; }
+    .card h3 { font-size: 1rem; }
+    .chart-box { position: relative; height: 320px; }
+    .chart-box.tall { height: 380px; }
+    .cand-list { display: grid; gap: 12px; }
+    .cand {
+      background: var(--card); border: 2px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; box-shadow: var(--shadow);
+    }
+    .cand header { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+    .rank { font-weight: 800; color: var(--accent); margin-right: 6px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    .chip {
+      border: 1.5px solid var(--border); border-radius: 999px; padding: 2px 8px;
+      font-size: .78rem; font-weight: 700; background: var(--chip);
+    }
+    .chip.stale, .chip.bad { color: var(--bad); border-color: var(--bad); }
+    .chip.warn { color: var(--warn); border-color: var(--warn); }
+    .chip.good { color: var(--good); border-color: var(--good); }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-top: 10px; }
+    .m .k { font-size: .75rem; color: var(--muted); font-weight: 650; }
+    .m .v { font-weight: 800; font-variant-numeric: tabular-nums; }
+    .pos { color: var(--good); }
+    .neg { color: var(--bad); }
+    .stance { margin: 8px 0 0; font-weight: 650; }
+    .sibling { margin-top: 10px; padding-top: 10px; border-top: 2px dashed var(--border); }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { border: 1.5px solid var(--border); padding: 7px 8px; text-align: left; vertical-align: top; }
+    th { background: var(--chip); }
+    .rules { margin: 0; padding-left: 1.2rem; }
+    .rules li { margin: 4px 0; }
+    .err { color: var(--bad); font-weight: 700; }
+    svg.icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div>
+      <h1>策略池新候選</h1>
+      <p class="sub" id="subtitle">12-01 短名單（新角度）· Phase 1 紙上 only</p>
+      <p class="sub" id="built-at"></p>
+    </div>
+    <div class="theme-wrap">
+      <button type="button" class="theme-btn" id="theme-btn" aria-haspopup="menu" aria-expanded="false" title="選擇主題" aria-label="選擇主題">
+        <svg class="icon" id="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu">
+        <button type="button" data-mode="system" role="menuitemradio" aria-checked="true">跟系統</button>
+        <button type="button" data-mode="light" role="menuitemradio" aria-checked="false">淺色</button>
+        <button type="button" data-mode="dark" role="menuitemradio" aria-checked="false">深色</button>
+      </div>
+    </div>
+  </div>
+  <main>
+    <div class="banners" id="banners"></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="tabs" role="tablist" aria-label="分頁">
+      <button class="tab" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview">總覽圖表</button>
+      <button class="tab" role="tab" id="tab-cands" aria-selected="false" aria-controls="panel-cands">八個新候選</button>
+      <button class="tab" role="tab" id="tab-context" aria-selected="false" aria-controls="panel-context">池外觀察同規則</button>
+    </div>
+    <section class="panel active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="grid-2">
+        <div class="card">
+          <h2>每日 US$ vs 官方紙閘（US$50／日）</h2>
+          <div class="chart-box"><canvas id="chart-day"></canvas></div>
+        </div>
+        <div class="card">
+          <h2>全程 Live PnL 同近 7 日 PnL</h2>
+          <div class="chart-box"><canvas id="chart-pnl"></canvas></div>
+        </div>
+        <div class="card">
+          <h2>歷史 Live PnL（分數板每日快照）</h2>
+          <p class="muted" style="margin:0 0 8px">trend_XAU_1h 唔喺分數板，呢圖淨顯示 Polymarket 候選。</p>
+          <div class="chart-box tall"><canvas id="chart-hist"></canvas></div>
+        </div>
+        <div class="card">
+          <h2>Year-goal registry</h2>
+          <div class="chart-box"><canvas id="chart-reg"></canvas></div>
+          <p class="muted" id="reg-note"></p>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="panel-cands" role="tabpanel" aria-labelledby="tab-cands">
+      <div class="cand-list" id="cand-list"></div>
+    </section>
+    <section class="panel" id="panel-context" role="tabpanel" aria-labelledby="tab-context">
+      <div class="card" id="sp-card" style="margin-bottom:14px"></div>
+      <div class="card" id="tv-card" style="margin-bottom:14px"></div>
+      <div class="card">
+        <h2>硬規則</h2>
+        <ul class="rules" id="rules"></ul>
+        <p class="muted" id="source-note"></p>
+      </div>
+    </section>
+  </main>
+  <script>
+  const THEME_KEY = "strategy-candidates-theme";
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  let DATA = null;
+  let charts = [];
+
+  function resolvedTheme(mode) {
+    if (mode === "light" || mode === "dark") return mode;
+    return mq.matches ? "dark" : "light";
+  }
+  function themeIcon(mode) {
+    const svg = document.getElementById("theme-icon");
+    if (mode === "dark") {
+      svg.innerHTML = '<path d="M21 14.3A8.5 8.5 0 1 1 9.7 3 7 7 0 0 0 21 14.3z"/>';
+    } else if (mode === "light") {
+      svg.innerHTML = '<circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+    } else {
+      svg.innerHTML = '<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/>';
+    }
+  }
+  function applyTheme(mode) {
+    const resolved = resolvedTheme(mode);
+    document.documentElement.setAttribute("data-theme-mode", mode);
+    document.documentElement.setAttribute("data-theme", resolved);
+    localStorage.setItem(THEME_KEY, mode);
+    document.querySelectorAll("#theme-menu [data-mode]").forEach((btn) => {
+      btn.setAttribute("aria-checked", btn.dataset.mode === mode ? "true" : "false");
+    });
+    themeIcon(mode);
+    if (window.Chart && DATA) refreshCharts();
+  }
+  function initTheme() {
+    const saved = localStorage.getItem(THEME_KEY) || "system";
+    applyTheme(saved);
+    mq.addEventListener("change", () => {
+      if ((localStorage.getItem(THEME_KEY) || "system") === "system") applyTheme("system");
+    });
+    const btn = document.getElementById("theme-btn");
+    const menu = document.getElementById("theme-menu");
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = menu.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-mode]");
+      if (!t) return;
+      applyTheme(t.dataset.mode);
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+    document.addEventListener("click", () => {
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  const money = (v, d=2) => {
+    if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+    const n = Number(v);
+    const sign = n < 0 ? "−" : n > 0 ? "+" : "";
+    return sign + "US$" + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  };
+  const num = (v, d=2) => {
+    if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+    return Number(v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  };
+  const clsNum = (v) => (v === null || v === undefined) ? "" : (Number(v) < 0 ? "neg" : Number(v) > 0 ? "pos" : "");
+  function cssVar(name) {
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  }
+  function chartColors() {
+    return {
+      fg: cssVar("--fg"),
+      muted: cssVar("--muted"),
+      good: cssVar("--good"),
+      bad: cssVar("--bad"),
+      accent: cssVar("--accent"),
+      accent2: cssVar("--accent-2"),
+      gate: cssVar("--gate"),
+      border: cssVar("--border"),
+      plot: cssVar("--plot"),
+      chip: cssVar("--chip"),
+    };
+  }
+
+  function setTabs() {
+    document.querySelectorAll(".tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", t === tab ? "true" : "false"));
+        document.querySelectorAll(".panel").forEach((p) => p.classList.toggle("active", p.id === tab.getAttribute("aria-controls")));
+      });
+    });
+  }
+
+  function render(data) {
+    DATA = data;
+    document.getElementById("subtitle").textContent = data.subtitle_yue || "";
+    const src = data.sources || {};
+    document.getElementById("built-at").textContent =
+      "頁面生成：" + (data.built_at || "—") +
+      "　·　分數板：" + (src.scoreboard_generated || "—") +
+      "　·　Trading View：" + (src.trading_view_generated || "—");
+
+    const banners = [];
+    banners.push("Phase 1 紙上 only。Proven 仍然係 0。唔升真倉、唔標 proven、唔開新官方紙。");
+    if (!data.any_candidate_near_gate) {
+      banners.push("八個 12-01 新候選無一條近官方紙閘（US$50／日）。");
+    }
+    const sp = data.sp_other_watch || {};
+    if (sp.metrics && sp.metrics.found) {
+      banners.push("池外 sp_other_w72 仍然最接近閘（而家 " + money(sp.metrics.usd_per_day) + "／日），只觀察、唔 promote。");
+    }
+    document.getElementById("banners").innerHTML = banners.map((t,i) =>
+      `<div class="banner${i===0?" warn":""}">${t}</div>`
+    ).join("");
+
+    const reg = data.registry || {};
+    const kpis = [
+      ["Proven", String(data.proven ?? 0)],
+      ["Paper-live", String(reg.paper_live ?? "—")],
+      ["Collecting", String(reg.collecting ?? "—")],
+      ["BT-only", String(reg.backtest_only ?? "—")],
+      ["Report-only", String(reg.report_only ?? "—")],
+      ["Retired", String(reg.retired ?? "—")],
+      ["PM-paper", String(reg.pm_paper ?? "—")],
+      ["官方紙閘", "US$50／日"],
+    ];
+    document.getElementById("kpis").innerHTML = kpis.map(([k,v]) =>
+      `<div class="kpi"><div class="lbl">${k}</div><div class="val">${v}</div></div>`
+    ).join("");
+
+    const list = document.getElementById("cand-list");
+    list.innerHTML = (data.candidates || []).map(renderCand).join("");
+    document.getElementById("sp-card").innerHTML = renderSp(sp);
+    document.getElementById("tv-card").innerHTML = renderSleeve(data.tv_sleeve);
+    document.getElementById("rules").innerHTML = (data.rules_yue || []).map((r) => `<li>${r}</li>`).join("");
+    document.getElementById("source-note").textContent = src.scoreboard_freshness_note_yue || "";
+    document.getElementById("reg-note").textContent =
+      "截至分數板 " + (src.scoreboard_generated || "—") +
+      "：paper-live " + (reg.paper_live ?? "—") +
+      "／collecting " + (reg.collecting ?? "—") +
+      "／BT " + (reg.backtest_only ?? "—") +
+      "／report " + (reg.report_only ?? "—") +
+      "／retired " + (reg.retired ?? "—") +
+      "／proven " + (data.proven ?? 0) +
+      "／pm-paper " + (reg.pm_paper ?? "—") + "。";
+    refreshCharts();
+  }
+
+  function metricCell(label, valueHtml) {
+    return `<div class="m"><div class="k">${label}</div><div class="v">${valueHtml}</div></div>`;
+  }
+
+  function renderCand(c) {
+    const m = c.metrics || {};
+    if (!m.found) {
+      return `<article class="cand"><header><h3><span class="rank">#${c.rank}</span>${c.title_yue}</h3></header><p class="err">分數板／來源未搵到呢條。</p><p class="stance">${c.stance_yue || ""}</p></article>`;
+    }
+    const chips = [];
+    chips.push(`<span class="chip">${c.subtitle_yue || ""}</span>`);
+    if (m.live_stale) chips.push(`<span class="chip stale">來源 stale${m.live_last_update ? "（最後 " + m.live_last_update + "）" : ""}</span>`);
+    if ((c.flags || []).includes("research_only")) chips.push(`<span class="chip warn">只作研究</span>`);
+    if ((c.flags || []).includes("observe_b2_only")) chips.push(`<span class="chip warn">只觀察 b2</span>`);
+    if (m.usd_per_day_computed) chips.push(`<span class="chip">每日由 go-live 計</span>`);
+    if (m.pnl_7d_computed) chips.push(`<span class="chip">7 日由權益曲線計</span>`);
+    chips.push(`<span class="chip">${m.source || ""}</span>`);
+    let sib = "";
+    if (c.sibling && c.sibling.metrics && c.sibling.metrics.found) {
+      const s = c.sibling.metrics;
+      sib = `<div class="sibling"><strong>同族對照 ${c.sibling.id}</strong>：全程 ${money(s.live_pnl)} · 每日 ${money(s.usd_per_day)} · 7 日 ${money(s.live_pnl_7d)}。${c.sibling.note_yue || ""}</div>`;
+    }
+    const nStr = m.settled != null ? (String(m.settled) + " settled" + (m.open != null ? "（+" + m.open + " open）" : "")) : (m.live_n_raw || "—");
+    return `<article class="cand">
+      <header>
+        <div>
+          <h3><span class="rank">#${c.rank}</span>${c.title_yue}</h3>
+          <div class="chips">${chips.join("")}</div>
+        </div>
+        <div class="m"><div class="k">每日 US$</div><div class="v ${clsNum(m.usd_per_day)}">${money(m.usd_per_day)}</div></div>
+      </header>
+      <p class="stance">${c.stance_yue || ""}</p>
+      <div class="metrics">
+        ${metricCell("Live PnL", `<span class="${clsNum(m.live_pnl)}">${money(m.live_pnl)}</span>`)}
+        ${metricCell("7 日 PnL", `<span class="${clsNum(m.live_pnl_7d)}">${money(m.live_pnl_7d)}</span>`)}
+        ${metricCell("日數", num(m.days_live, 1))}
+        ${metricCell("已結／倉", nStr)}
+        ${metricCell("權益", money(m.equity))}
+        ${metricCell("最後更新", m.live_last_update || "—")}
+      </div>
+      ${sib}
+    </article>`;
+  }
+
+  function renderSp(sp) {
+    const m = (sp && sp.metrics) || {};
+    if (!sp || !m.found) return "<h2>池外 sp_other_w72</h2><p>分數板未搵到。</p>";
+    const wallets = (sp.wallets || []).map((w) =>
+      `<tr><td>${w.strategy || ""}</td><td class="${clsNum(w.live_pnl)}">${money(w.live_pnl)}</td><td class="${clsNum(w.live_pnl_7d)}">${money(w.live_pnl_7d)}</td><td class="${clsNum(w.usd_per_day)}">${money(w.usd_per_day)}</td><td>${w.live_last_update || "—"}</td></tr>`
+    ).join("");
+    return `<h2>${sp.title_yue}</h2>
+      <p class="stance">${sp.stance_yue}</p>
+      <div class="metrics">
+        ${metricCell("Live PnL", `<span class="${clsNum(m.live_pnl)}">${money(m.live_pnl)}</span>`)}
+        ${metricCell("7 日 PnL", `<span class="${clsNum(m.live_pnl_7d)}">${money(m.live_pnl_7d)}</span>`)}
+        ${metricCell("每日 US$", `<span class="${clsNum(m.usd_per_day)}">${money(m.usd_per_day)}</span>`)}
+        ${metricCell("日數", num(m.days_live, 1))}
+        ${metricCell("已結", m.settled != null ? String(m.settled) : "—")}
+        ${metricCell("最後更新", m.live_last_update || "—")}
+      </div>
+      ${wallets ? `<h3 style="margin-top:14px">細本 wallet（只參考，唔升倉）</h3>
+      <table><thead><tr><th>書</th><th>PnL</th><th>7 日</th><th>每日</th><th>最後更新</th></tr></thead><tbody>${wallets}</tbody></table>` : ""}`;
+  }
+
+  function renderSleeve(s) {
+    if (!s || !s.found) return "<h2>Trading View sleeve</h2><p>未讀到 TV dashboard 快照。</p>";
+    const tone = s.still_red ? "bad" : "good";
+    return `<h2>Trading View 整個 sleeve（trend_XAU_1h 背景）</h2>
+      <p class="stance">trend_XAU_1h 本身繼續現有紙上、唔開新書。整個 TV sleeve 而家仍然係<span class="${tone}"> ${s.still_red ? "紅" : "唔係紅"}</span>。</p>
+      <div class="metrics">
+        ${metricCell("Sleeve PnL", `<span class="${clsNum(s.pnl)}">${money(s.pnl)}</span>`)}
+        ${metricCell("7 日（曲線計）", `<span class="${clsNum(s.pnl_7d)}">${money(s.pnl_7d)}</span>`)}
+        ${metricCell("已實現", `<span class="${clsNum(s.realized_usd)}">${money(s.realized_usd)}</span>`)}
+        ${metricCell("未實現", `<span class="${clsNum(s.unrealized_usd)}">${money(s.unrealized_usd)}</span>`)}
+        ${metricCell("書本數", String(s.n_books ?? "—"))}
+        ${metricCell("快照", s.as_of || "—")}
+      </div>`;
+  }
+
+  function destroyCharts() {
+    charts.forEach((c) => { try { c.destroy(); } catch (e) {} });
+    charts = [];
+  }
+
+  function refreshCharts() {
+    if (!DATA || !window.Chart) return;
+    destroyCharts();
+    const col = chartColors();
+    const common = {
+      color: col.fg,
+      borderColor: col.border,
+      plugins: {
+        legend: { labels: { color: col.fg, font: { weight: "700" } } },
+        tooltip: { titleColor: col.fg, bodyColor: col.fg, backgroundColor: col.plot, borderColor: col.border, borderWidth: 1 }
+      },
+      scales: {
+        x: { ticks: { color: col.fg, maxRotation: 50, font: { weight: "650" } }, grid: { color: col.chip } },
+        y: { ticks: { color: col.fg, font: { weight: "650" } }, grid: { color: col.chip } }
+      }
+    };
+    const cands = DATA.candidates || [];
+    const labels = cands.map((c) => "#" + c.rank + " " + (c.id || "").replace(/_hold$/, ""));
+    const dayVals = cands.map((c) => c.metrics && c.metrics.found ? c.metrics.usd_per_day : null);
+    const sp = DATA.sp_other_watch;
+    const dayLabels = labels.concat(["sp_other_w72（池外）"]);
+    const dayData = dayVals.concat([sp && sp.metrics && sp.metrics.found ? sp.metrics.usd_per_day : null]);
+    const dayColors = dayVals.map((v) => (v != null && v >= 0 ? col.good : col.bad)).concat([col.accent2]);
+
+    charts.push(new Chart(document.getElementById("chart-day"), {
+      type: "bar",
+      data: {
+        labels: dayLabels,
+        datasets: [
+          { label: "US$／日", data: dayData, backgroundColor: dayColors, borderColor: col.border, borderWidth: 1 },
+        ]
+      },
+      options: {
+        ...common,
+        indexAxis: "y",
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          ...common.plugins,
+          annotation: undefined,
+        },
+        scales: {
+          x: { ...common.scales.y, title: { display: true, text: "US$／日", color: col.fg, font: { weight: "700" } },
+               suggestedMax: Math.max(50, ...dayData.filter((x)=>x!=null).map(Math.abs), 0) },
+          y: { ...common.scales.x, ticks: { ...common.scales.x.ticks, maxRotation: 0 } }
+        }
+      },
+      plugins: [{
+        id: "gateLine",
+        afterDraw(chart) {
+          const x = chart.scales.x;
+          const y = chart.scales.y;
+          if (!x || !y) return;
+          const px = x.getPixelForValue(DATA.gate_usd_per_day);
+          const ctx = chart.ctx;
+          ctx.save();
+          ctx.strokeStyle = col.gate;
+          ctx.lineWidth = 2;
+          ctx.setLineDash([6, 4]);
+          ctx.beginPath();
+          ctx.moveTo(px, y.top);
+          ctx.lineTo(px, y.bottom);
+          ctx.stroke();
+          ctx.fillStyle = col.gate;
+          ctx.font = "700 12px -apple-system, sans-serif";
+          ctx.fillText("閘 US$50／日", Math.min(px + 6, x.right - 90), y.top + 14);
+          ctx.restore();
+        }
+      }]
+    }));
+
+    charts.push(new Chart(document.getElementById("chart-pnl"), {
+      type: "bar",
+      data: {
+        labels,
+        datasets: [
+          { label: "全程 Live PnL", data: cands.map((c) => c.metrics && c.metrics.found ? c.metrics.live_pnl : null), backgroundColor: col.accent, borderColor: col.border, borderWidth: 1 },
+          { label: "近 7 日 PnL", data: cands.map((c) => c.metrics && c.metrics.found ? c.metrics.live_pnl_7d : null), backgroundColor: col.accent2, borderColor: col.border, borderWidth: 1 },
+        ]
+      },
+      options: { ...common, responsive: true, maintainAspectRatio: false }
+    }));
+
+    const hist = DATA.history || {};
+    const histIds = cands.filter((c) => hist[c.id] && hist[c.id].length).map((c) => c.id);
+    const dates = Array.from(new Set(histIds.flatMap((id) => hist[id].map((p) => p.date)))).sort();
+    const palette = [col.accent, col.good, col.accent2, col.gate, col.fg, col.bad, col.muted, "#0ea5e9"];
+    charts.push(new Chart(document.getElementById("chart-hist"), {
+      type: "line",
+      data: {
+        labels: dates,
+        datasets: histIds.map((id, i) => {
+          const map = Object.fromEntries((hist[id] || []).map((p) => [p.date, p.pnl]));
+          return {
+            label: id.replace(/_hold$/, ""),
+            data: dates.map((d) => map[d] ?? null),
+            borderColor: palette[i % palette.length],
+            backgroundColor: "transparent",
+            borderWidth: 2.5,
+            pointRadius: 2,
+            spanGaps: true,
+          };
+        })
+      },
+      options: { ...common, responsive: true, maintainAspectRatio: false, interaction: { mode: "index", intersect: false } }
+    }));
+
+    const reg = DATA.registry || {};
+    const slices = [
+      ["paper-live", reg.paper_live, col.accent],
+      ["collecting", reg.collecting, col.accent2],
+      ["BT-only", reg.backtest_only, col.gate],
+      ["report-only", reg.report_only, col.muted],
+      ["retired", reg.retired, col.bad],
+      ["proven", DATA.proven ?? 0, col.good],
+    ];
+    charts.push(new Chart(document.getElementById("chart-reg"), {
+      type: "doughnut",
+      data: {
+        labels: slices.map((s) => s[0] + " " + s[1]),
+        datasets: [{ data: slices.map((s) => s[1] || 0), backgroundColor: slices.map((s) => s[2]), borderColor: col.border, borderWidth: 2 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: "right", labels: { color: col.fg, font: { weight: "700" }, boxWidth: 16 } } }
+      }
+    }));
+  }
+
+  async function boot() {
+    initTheme();
+    setTabs();
+    try {
+      const res = await fetch("data.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      render(data);
+    } catch (err) {
+      document.getElementById("banners").innerHTML = `<div class="banner bad">讀唔到 data.json：${String(err)}</div>`;
+    }
+  }
+  document.addEventListener("DOMContentLoaded", boot);
+  </script>
+</body>
+</html>
